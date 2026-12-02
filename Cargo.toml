@@ -6,7 +6,5 @@ edition = "2024"
 [dependencies]
 indexmap = "2.14.2"
 
-[[bin]]
-name = "day-1"
-test = false
-bench = false
+[profile.release]
+overflow-checks = true
